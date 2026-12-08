@@ -3,7 +3,7 @@ import boto3
 import streamlit as st
 
 st.set_page_config(page_title="SAS Tudástár", page_icon="💻", layout="centered")
-st.title("💻 Rendelet Tudástár")
+st.title("💻 SAS Tudástár")
 
 # 1. Egyszerű jelszavas belépés külső felhasználóknak
 APP_PASSWORD = os.environ["APP_PASSWORD"]
